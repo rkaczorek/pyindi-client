@@ -14,7 +14,7 @@ Vcs-Git: https://github.com/indilib/pyindi-client.git
 Vcs-Browser: https://github.com/indilib/pyindi-client
 
 Package: python3-indi-client
-Architecture: all
+Architecture: any
 Depends:
  ${python3:Depends} , ${misc:Depends}
 Provides: ${python3:Provides}
